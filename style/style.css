@@ -5,17 +5,39 @@
 }
 body{
     background-color: rgb(255, 255, 255);
-    font-family: fantasy;
+    font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
 }
 .contenedorbody{
-    width: 100vh;
+    height: 100vh;
     display: flex;
-    background-color: rgb(224, 245, 245);
 }
 .main{
     flex: 3;
     padding: 40px;
-    background-color: rgb(245, 184, 227);
+    background-color: rgb(255, 255, 255);
     overflow-y: auto;
+}
+.menu ul{
+    list-style-type: none;
+    text-align: center;
+}
+.menu{
+    flex:1;
+    background-color: black;
+    color:white;
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+.menu li{
+    margin: 20px 0;
+}
+.menu a{
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+.menu a:hover{
+    color: pink;
 }
